@@ -1,4 +1,4 @@
--crear 
+	-crear 
 composer config -g policy.advisories.block false
 composer create-project laravel/laravel:^10.0 colegio-backend
 
